@@ -1,0 +1,23 @@
+# Captured images and local test output
+*.jpg
+*.jpeg
+*.png
+*.raw
+*.bag
+*.log
+captures/
+
+# Local machine/device configuration
+config.local.*
+*.local.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Windows
+Thumbs.db
+Desktop.ini
